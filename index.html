@@ -216,6 +216,15 @@ nav {
 
     center/cover;
 
+}.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.55;
+  pointer-events: none;
 }
 
 .hero::after {
@@ -725,6 +734,9 @@ footer p { color: #777; font-size: 16px; }
 </nav>
 
 <header class="hero" id="home">
+<video class="hero-video" autoplay muted loop playsinline preload="metadata">
+  <source src="background.mp4" type="video/mp4">
+</video>
 
   <div class="hero-content reveal">
 
